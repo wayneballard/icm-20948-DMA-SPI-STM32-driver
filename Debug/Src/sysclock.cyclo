@@ -1,0 +1,5 @@
+../Inc/cmsis/core_cm4.h:1814:22:void __NVIC_SetPriority(IRQn_Type, uint32_t)	2
+../Inc/cmsis/core_cm4.h:2022:26:uint32_t SysTick_Config(uint32_t)	2
+../Src/sysclock.cpp:18:17:void SysTick_Handler()	1
+../Src/sysclock.cpp:23:7:void hal::clock::init(uint32_t)	1
+../Src/sysclock.cpp:27:11:uint32_t hal::clock::millis()	1

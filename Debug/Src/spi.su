@@ -1,0 +1,6 @@
+../Src/spi.cpp:15:7:void hal::spi::enable_clocks()	4	static
+../Src/spi.cpp:22:7:void hal::spi::configure_spi()	4	static
+../Src/spi.cpp:60:7:void hal::spi::chip_select(bool)	16	static
+../Src/spi.cpp:69:10:uint8_t hal::spi::write(uint8_t)	24	static
+../Src/spi.cpp:85:10:uint8_t hal::spi::read_register(uint8_t)	24	static
+../Src/spi.cpp:94:7:void hal::spi::write_register(uint8_t, uint8_t)	16	static

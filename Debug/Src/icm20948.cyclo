@@ -1,0 +1,15 @@
+../Src/icm20948.cpp:15:7:void hal::icm20948::select_bank(uint8_t)	2
+../Src/icm20948.cpp:24:8:void hal::icm20948::Bank_0::heartbeat()	1
+../Src/icm20948.cpp:29:8:void hal::icm20948::Bank_0::reset_DEVICE()	1
+../Src/icm20948.cpp:36:8:void hal::icm20948::Bank_0::SLEEP()	1
+../Src/icm20948.cpp:43:8:void hal::icm20948::Bank_0::wake_up()	1
+../Src/icm20948.cpp:52:8:void hal::icm20948::Bank_0::enable_LP()	1
+../Src/icm20948.cpp:59:8:void hal::icm20948::Bank_0::TEMP_DIS()	1
+../Src/icm20948.cpp:66:8:void hal::icm20948::Bank_0::enable_all_axes()	1
+../Src/icm20948.cpp:72:11:int16_t hal::icm20948::Bank_0::read_sensor(uint8_t, uint8_t)	1
+../Src/icm20948.cpp:82:8:void hal::icm20948::Bank_2::set_gyro_sample_rate(uint8_t)	1
+../Src/icm20948.cpp:87:8:void hal::icm20948::Bank_2::set_gyro_range(uint8_t)	2
+../Src/icm20948.cpp:98:8:void hal::icm20948::Bank_2::set_gyro_dlpf(uint8_t)	2
+../Src/icm20948.cpp:110:8:void hal::icm20948::Bank_2::set_accel_sample_rate(uint16_t)	2
+../Src/icm20948.cpp:123:8:void hal::icm20948::Bank_2::set_accel_range(uint8_t)	2
+../Src/icm20948.cpp:134:8:void hal::icm20948::Bank_2::set_accel_dlpf(uint8_t)	2

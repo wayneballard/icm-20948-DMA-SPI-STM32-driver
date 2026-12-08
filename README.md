@@ -81,7 +81,7 @@ The TX stream transmits dummy bytes when receiving sensor data, generating the S
 ├── STM32F411RETX_RAM.ld
 ├── README.md
 ├── LICENSE
-└── .gitignore
+└── cp.project
 ```
 
 ## 📸 Hardware Demonstration

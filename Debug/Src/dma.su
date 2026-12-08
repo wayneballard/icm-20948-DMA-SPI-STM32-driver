@@ -1,5 +1,0 @@
-../Src/dma.cpp:15:7:void hal::dma::enable_clock()	4	static
-../Src/dma.cpp:19:7:void hal::dma::init_SPI1_stream()	4	static
-../Src/dma.cpp:47:12:hal::dma::DmaStatus hal::dma::SPI1_transfer(uint8_t, uint8_t, uint8_t*, uint8_t*, size_t, size_t)	40	static
-../Src/dma.cpp:155:7:bool hal::dma::handle_EIF()	16	static
-../Src/dma.cpp:193:12:hal::dma::DmaStatus hal::dma::handle_timeout()	8	static

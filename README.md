@@ -1,4 +1,4 @@
-# ICM-20948 DMA SPI STM32 Driver
+# 🤖 ICM-20948 DMA SPI STM32 Driver
 
 A custom register-level C++ driver for the **ICM-20948 9-axis IMU**, initially targeting the **STM32F411RE** microcontroller.
 
@@ -22,7 +22,7 @@ The project implements low-level SPI communication and DMA-based data acquisitio
 - [ ] Sensor calibration
 - [ ] Orientation estimation
       
-## Hardware
+## 🖥️ Hardware
 
 | Component | Description |
 |---|---|
@@ -31,7 +31,7 @@ The project implements low-level SPI communication and DMA-based data acquisitio
 | Communication | SPI |
 | DMA controller | DMA2 |
 
-### SPI Pin Configuration
+### 📌 SPI Pin Configuration
 
 | STM32 Pin | SPI Function | Connection |
 |---|---|---|
@@ -40,7 +40,7 @@ The project implements low-level SPI communication and DMA-based data acquisitio
 | PA7 | SPI1_MOSI | IMU MOSI |
 | PA4 | Chip Select | IMU CS |
 
-## DMA Configuration
+## 🔄 DMA Configuration
 
 The driver uses two DMA2 streams to implement full-duplex SPI communication.
 
@@ -51,7 +51,7 @@ The driver uses two DMA2 streams to implement full-duplex SPI communication.
 
 The TX stream transmits dummy bytes when receiving sensor data, generating the SPI clock required for the RX stream.
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 .
@@ -84,11 +84,11 @@ The TX stream transmits dummy bytes when receiving sensor data, generating the S
 └── .gitignore
 ```
 
-## Hardware Demonstration
+## 📸 Hardware Demonstration
 
 The driver has been tested with the STM32F411RE and ICM-20948 sensor.
 
-## Architecture
+## 🏗️ Architecture
 
 The project is organized into separate hardware and sensor-specific components.
 
@@ -108,12 +108,12 @@ DMA Controller
 STM32F411RE Hardware
 ```
 
-## Contributing
+## 🤝 Contributing
 
 Contributions, suggestions and bug reports are welcome.
 
 If you find an issue or have an idea for improvement, feel free to open an issue or submit a pull request.
 
-## License
+## 📄 License
 
 This project is distributed under the MIT file.

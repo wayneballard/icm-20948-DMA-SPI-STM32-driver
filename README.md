@@ -88,8 +88,6 @@ The TX stream transmits dummy bytes when receiving sensor data, generating the S
 
 The driver has been tested with the STM32F411RE and ICM-20948 sensor.
 
-## Getting Started
-
 ## Architecture
 
 The project is organized into separate hardware and sensor-specific components.

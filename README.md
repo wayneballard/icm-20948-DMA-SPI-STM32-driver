@@ -116,4 +116,4 @@ If you find an issue or have an idea for improvement, feel free to open an issue
 
 ## 📄 License
 
-This project is distributed under the MIT file.
+This project is distributed under the MIT license.

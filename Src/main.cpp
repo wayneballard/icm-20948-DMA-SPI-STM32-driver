@@ -91,25 +91,6 @@ int main(void)
     }
 }
 
-//	while (true){
-//	    volatile int16_t accel_x =
-//	        hal::icm20948::Bank_0::read_sensor(0x2D, 0x2E);
 
-//	    volatile int16_t accel_y =
-//	        hal::icm20948::Bank_0::read_sensor(0x2F, 0x30);
-
-//	    volatile int16_t accel_z =
-//	        hal::icm20948::Bank_0::read_sensor(0x31, 0x32);
-
-	    // Gyroscope
-//	    volatile int16_t gyro_x =
-//	        hal::icm20948::Bank_0::read_sensor(0x33, 0x34);
-
-//	    volatile int16_t gyro_y =
-//	        hal::icm20948::Bank_0::read_sensor(0x35, 0x36);
-
-//	    volatile int16_t gyro_z =
-//	        hal::icm20948::Bank_0::read_sensor(0x37, 0x38);
-//	}
 
 

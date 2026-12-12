@@ -59,7 +59,7 @@ namespace hal::icm20948{
 		void TEMP_DIS(){
 			select_bank(0);
 			uint8_t value = hal::spi::read_register(PWR_MGMT_1);
-			value |= 0x10U;
+			value |= 0x08U;
 			hal::spi::write_register(PWR_MGMT_1, value);
 		}
 

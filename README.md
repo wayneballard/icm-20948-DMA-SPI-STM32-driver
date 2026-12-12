@@ -17,8 +17,8 @@ The project implements low-level SPI communication and DMA-based data acquisitio
 - [x] DMA error detection
 - [x] Transfer timeout handling
 - [x] Buffer-capacity validation
-- [ ] SPI error handling
-- [ ] DMA interrupt-based transfers
+- [x] SPI error handling
+- [ ] non-blocking DMA interrupt-based transfers
 - [ ] Sensor calibration
 - [ ] Orientation estimation
       
@@ -80,8 +80,8 @@ The TX stream transmits dummy bytes when receiving sensor data, generating the S
 ├── STM32F411RETX_FLASH.ld
 ├── STM32F411RETX_RAM.ld
 ├── README.md
-├── LICENSE
-└── .cproject
+├── .cproject
+└── .project
 ```
 
 ## 📸 Hardware Demonstration
